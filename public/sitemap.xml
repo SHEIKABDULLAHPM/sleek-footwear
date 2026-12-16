@@ -1,0 +1,36 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
+  <url><loc>/</loc><changefreq>weekly</changefreq><priority>1.0</priority></url>
+  <url><loc>/collections</loc><changefreq>weekly</changefreq><priority>0.9</priority></url>
+  <url><loc>/collections/men</loc><changefreq>weekly</changefreq><priority>0.8</priority></url>
+  <url><loc>/collections/women</loc><changefreq>weekly</changefreq><priority>0.8</priority></url>
+  <url><loc>/collections/kids</loc><changefreq>weekly</changefreq><priority>0.8</priority></url>
+  <url><loc>/collections/sports</loc><changefreq>weekly</changefreq><priority>0.8</priority></url>
+  <url><loc>/collections/casual</loc><changefreq>weekly</changefreq><priority>0.8</priority></url>
+  <url><loc>/collections/formal</loc><changefreq>weekly</changefreq><priority>0.8</priority></url>
+  <url><loc>/collections/sandals</loc><changefreq>weekly</changefreq><priority>0.8</priority></url>
+  <url><loc>/collections/bags-luggage</loc><changefreq>weekly</changefreq><priority>0.9</priority></url>
+  <url><loc>/collections/backpacks</loc><changefreq>weekly</changefreq><priority>0.8</priority></url>
+  <url><loc>/collections/handbags</loc><changefreq>weekly</changefreq><priority>0.8</priority></url>
+  <url><loc>/collections/travel</loc><changefreq>weekly</changefreq><priority>0.8</priority></url>
+  <url><loc>/collections/luggage</loc><changefreq>weekly</changefreq><priority>0.8</priority></url>
+  <url><loc>/new-arrivals</loc><changefreq>weekly</changefreq><priority>0.85</priority></url>
+  <url><loc>/offers</loc><changefreq>weekly</changefreq><priority>0.85</priority></url>
+  <url><loc>/about</loc><changefreq>monthly</changefreq><priority>0.7</priority></url>
+  <url><loc>/store</loc><changefreq>monthly</changefreq><priority>0.8</priority></url>
+  <url><loc>/contact</loc><changefreq>monthly</changefreq><priority>0.7</priority></url>
+  <url><loc>/collections/brands</loc><changefreq>weekly</changefreq><priority>0.85</priority></url>
+  <url><loc>/collections/brands/nike</loc><changefreq>weekly</changefreq><priority>0.75</priority></url>
+  <url><loc>/collections/brands/puma</loc><changefreq>weekly</changefreq><priority>0.75</priority></url>
+  <url><loc>/collections/brands/crocs</loc><changefreq>weekly</changefreq><priority>0.75</priority></url>
+  <url><loc>/collections/brands/adidas</loc><changefreq>weekly</changefreq><priority>0.75</priority></url>
+  <url><loc>/collections/brands/reebok</loc><changefreq>weekly</changefreq><priority>0.75</priority></url>
+  <url><loc>/collections/brands/skechers</loc><changefreq>weekly</changefreq><priority>0.75</priority></url>
+  <url><loc>/collections/brands/new-balance</loc><changefreq>weekly</changefreq><priority>0.75</priority></url>
+  <url><loc>/collections/brands/asics</loc><changefreq>weekly</changefreq><priority>0.75</priority></url>
+  <url><loc>/collections/brands/fila</loc><changefreq>weekly</changefreq><priority>0.75</priority></url>
+  <url><loc>/collections/brands/converse</loc><changefreq>weekly</changefreq><priority>0.75</priority></url>
+  <url><loc>/collections/brands/campus</loc><changefreq>weekly</changefreq><priority>0.75</priority></url>
+  <url><loc>/collections/brands/woodland</loc><changefreq>weekly</changefreq><priority>0.75</priority></url>
+  <url><loc>/collections/brands/bata</loc><changefreq>weekly</changefreq><priority>0.75</priority></url>
+</urlset>
